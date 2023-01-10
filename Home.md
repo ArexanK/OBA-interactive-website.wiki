@@ -62,6 +62,5 @@ de pagina's zijn gemaakt maar moet nog gekoppeld worden, voor toegankelijkheid w
 ```
 ## Integreren
 De site staat online op Github en kan worden bekeken.
-
-
+(http://fix-flow-interactive-web.student.fdnd.nl)
 ## Testen
