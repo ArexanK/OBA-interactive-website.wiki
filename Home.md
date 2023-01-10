@@ -1,4 +1,6 @@
 ## Analyseren
+Deze sprint staat in het teken van het toepassen van interactie op de website. 
+kleurencontrast aangepast naar Oba huisstijl. Opdrachtgever gaf aan dat wij aan de huisstijl van Oba moesten houden betreft fonts en kleuren. dit heb ik toegepast aan mijn website.
 
 
 ## Ontwerpen
