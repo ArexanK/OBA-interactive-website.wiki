@@ -8,7 +8,11 @@ de pagina's zijn gemaakt maar moet nog gekoppeld worden, voor toegankelijkheid w
 
 
 ![895C35D8-1857-4A01-B4A7-18ADE12AF24D](https://user-images.githubusercontent.com/94745953/208305575-f3b6930a-a35c-4be7-961b-a0166ea53245.jpeg)
+
+
 <img width="1314" alt="Screenshot 2023-01-08 at 12 21 17" src="https://user-images.githubusercontent.com/94745953/211661263-f61a29ed-789d-49f3-b9f4-75bf17f38e45.png">
+
+<img width="1120" alt="Screenshot 2023-01-10 at 22 26 48" src="https://user-images.githubusercontent.com/94745953/211666150-ca8c02a9-c122-4dee-89cc-afbffee6be6b.png">
 <img width="1142" alt="Screenshot 2023-01-08 at 12 46 24" src="https://user-images.githubusercontent.com/94745953/211661275-8f960a51-57b0-4678-8871-bbc8309ff853.png">
 
 <img width="1058" alt="Screenshot 2023-01-08 at 12 50 56" src="https://user-images.githubusercontent.com/94745953/211661285-356d6c25-11f5-4b10-b46c-5c51d3532b5d.png">
