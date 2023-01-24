@@ -1,5 +1,5 @@
 ## Analyseren
-Voor deze sprint moesten we een interactieve website ontwerpen voor de opdrachtgever. Ik ben verder gegaan met hetzelfde user story en een vragenlijst toegevoegd, waar ik geoefend hebt met maken van formulieren. Leden zullen een vragenlijst invullen om de eerste aanbevelingen te krijgen.
+Voor deze sprint moesten we een interactieve website ontwerpen voor de opdrachtgever. Ik ben verder gegaan met hetzelfde user story en een vragenlijst toegevoegd, met gebruik van formulier methode in html.Leden zullen een vragenlijst invullen om de eerste aanbevelingen te krijgen.
 
 ## Ontwerpen
 Ik heb schets gemaakt van de vragenlijst en wat de interactie wordt door het gebruiken van de buttons en invullen van de vragen. 
