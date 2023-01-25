@@ -61,10 +61,22 @@ de pagina's zijn gemaakt maar moet nog gekoppeld worden, voor toegankelijkheid w
         </div>
       
       </div>
-      </div>
+  
+![D8637DE4-9778-4B45-83CF-F2A799FEB89F](https://user-images.githubusercontent.com/94745953/214532599-c1b1d238-6682-493f-bb6f-5b65c8689644.jpeg)
+![00BEA50E-01B5-4721-B884-CD6D105A3A06](https://user-images.githubusercontent.com/94745953/214532607-260b6886-68de-4a70-8eac-f34d939e640e.jpeg)
+    </div>
     </form>
 ```
 ## Integreren
 De site staat online op Github en kan worden bekeken.
 (http://fix-flow-interactive-web.student.fdnd.nl)
 ## Testen
+
+![00937163-184D-418D-A084-F81C59CE6B84](https://user-images.githubusercontent.com/94745953/214532703-864cda07-b2c4-4bbd-aaba-eeec3bf5b930.jpeg)
+![321A07D4-89C9-4C13-B896-B84C3733D7B8](https://user-images.githubusercontent.com/94745953/214532719-1ee7f30f-e706-46ab-9574-7f7ddc338e4d.jpeg)
+
+
+
+
+
+
